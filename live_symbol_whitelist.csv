@@ -1,0 +1,19 @@
+symbol,enabled,rank,score,source,note,updated_at_ms
+BTCUSDT,1,1,0.95,agent,test,1733000000000
+TAOUSDT,1,1,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152337
+FETUSDT,1,2,0.66,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152375
+ONDOUSDT,1,3,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152396
+ZECUSDT,1,4,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152427
+DASHUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152482
+JSTUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:LONG sl:3.7% rr:2.0",1795958152705
+JUPUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152506
+KNTQUSDT,1,5,0.6667,session_scan_london_10x,"10x_setup side:LONG sl:3.7% rr:2.0",1795958124593
+LDOUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:LONG sl:3.7% rr:2.0",1795958152641
+LITUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958152567
+MNTUSDT,1,5,0.6633,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958152681
+NVDABUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958152617
+OPUSDT,1,5,0.65,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:1.9",1795958152662
+PIEVERSEUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958152588
+SENTUSDT,1,5,0.6567,session_scan_ny_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958152526
+SOXLBUSDT,1,5,0.6667,session_scan_london_10x,"10x_setup side:LONG sl:3.8% rr:2.0",1795958124627
+XMRUSDT,1,5,0.6667,session_scan_ny_10x,"10x_setup side:SHORT sl:3.0% rr:2.0",1795958152449
